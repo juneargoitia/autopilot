@@ -1,5 +1,6 @@
 # SISTEMA DE CONDUCCIÓN AUTÓNOMA MEDIANTE VISIÓN ARTIFICIAL CON OPENCV
 Fundamentos de los Sistemas Inteligentes · Grado en Ciencia e Ingeniería de Datos · ULPGC · 2026-2027 
+
 **Miembros:** Pablo Castillo Garcerá y June Argoitia Aguirrezabalaga
 
 ## 1. Introducción y objetivos del trabajo
